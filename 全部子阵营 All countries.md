@@ -6,6 +6,9 @@
 
 共有三个国家：联合国总督、欧洲联盟、不列颠王国。
 
+<details>
+<summary>展开</summary>
+
 ![盟军子阵营列表](images/e2afd8d2-a690-4e3a-88c6-e35999bafc1a.png)
 
 ![联合国总督](images/390bf0f5-ad17-4b1b-9a6c-64118cd37f0e.png)
@@ -14,9 +17,14 @@
 
 ![不列颠王国](images/7c875dc4-7581-4752-937d-2f4e1ca23014.png)
 
+</details>
+
 ## 苏联阵营
 
 共有三个国家：俄罗斯、拉非公社、中国。
+
+<details>
+<summary>展开</summary>
 
 ![苏联子阵营列表](images/ac6eea4c-d4ca-406b-b27b-0a030fc61fdb.png)
 
@@ -26,9 +34,14 @@
 
 ![中国](images/e96b1907-4f5a-44f1-9036-9284f48f460c.png)
 
+</details>
+
 ## 尤里阵营
 
 共有三个国家：心灵秘社、洛龙组织、皇家护卫。
+
+<details>
+<summary>展开</summary>
 
 ![尤里子阵营列表](images/78b81f3e-3b77-4ce3-b838-730e88bd9ef9.png)
 
@@ -38,9 +51,14 @@
 
 ![皇家护卫](images/25515940-8f99-40c9-8b10-b674b0e071d7.png)
 
+</details>
+
 ## 帕洛阵营
 
 共有三个国家：帕洛组织、国漫之光、偷心者联盟。
+
+<details>
+<summary>展开</summary>
 
 ![帕洛子阵营列表](images/5f65252e-6919-4102-8ec3-5a77088e108b.png)
 
@@ -49,3 +67,5 @@
 ![国漫之光](images/98a4dcd1-5323-48d3-99bd-08b7282f43c7.png)
 
 ![偷心者联盟](images/74df2b3d-5058-4a66-8b7e-2feeb9b8caf0.png)
+
+</details>
