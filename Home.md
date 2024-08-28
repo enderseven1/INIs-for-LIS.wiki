@@ -3,13 +3,13 @@
 
 ---
 
-Thanks for playing!
+最后修改：2024.8.28
 
 ![Logo](images/a7e7d527-ee07-45b4-a506-12df3943fea0.png)
 
 ## 基本信息
 
-命令与征服：落日之光 3.5 版本帮助文档 by Shimada Mizuki  
+命令与征服：落日之光 3.5.1 版本帮助文档 by Shimada Mizuki  
 关于最新消息与更新请访问[作者B站主页](https://space.bilibili.com/34117449)。
 
 ## Mod下载链接
